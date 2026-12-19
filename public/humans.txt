@@ -1,0 +1,7 @@
+/* TEAM */
+Website: Raed Ben Bettaieb, Hichem Ben Moussa
+Event: Forum SUP'COM 2026, REDIRECTION
+Organiser: SUP'COM, Ecole Superieure des Communications de Tunis
+
+/* SITE */
+Built with: React, Vite, Three.js, Node.js, SQLite
